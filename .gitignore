@@ -1,0 +1,31 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Unpacked outputs, game binaries, and analysis artifacts
+output/
+profiles/
+*.exe
+*.dll
+*.bin
+*.dmp
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.json
+*.log
+*.tmp
+*_unpacked*
+*_dump*
+
+# Editor / IDE
+.vscode/
+.idea/
